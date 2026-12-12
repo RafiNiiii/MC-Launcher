@@ -1,0 +1,36 @@
+{
+  "_help": [
+    "هذي قائمة مودات MC. أي تعديل هنا يوصل لكل اللاعبين خلال دقايق، بدون تحديث للانشر.",
+    "packs = باكات جاهزة: اللاعب يضغط تثبيت، فتنسوى له نسخة جديدة في المكتبة فيها كل المودات.",
+    "mods = مودات مفردة: اللاعب يختار النسخة اللي يبي يحمّل لها المود.",
+    "مود من Modrinth: { \"modrinth\": \"اسم-المود\" } (الاسم من آخر رابط المود في modrinth.com)",
+    "مود من CurseForge: { \"curseforge\": رقم-المود, \"name\": \"الاسم\" } (يحتاج اللاعب مفتاح CurseForge في الإعدادات)",
+    "مود من صنعك: { \"name\": \"الاسم\", \"url\": \"رابط ملف jar\", \"loaders\": [\"fabric\"], \"versions\": [\"1.21.1\"] }",
+    "note = كلمة منك تطلع تحت المود (اختياري)"
+  ],
+  "title": "مودات MC",
+  "subtitle": "مودات يختارها لك صاحب اللانشر، حمّلها بضغطة",
+  "packs": [
+    {
+      "name": "MC أداء",
+      "description": "يرفع الـFPS ويخفف اللاق، مع شيدرز وقائمة مودات",
+      "mcVersion": "1.21.1",
+      "loader": "fabric",
+      "mods": ["sodium", "lithium", "ferrite-core", "entityculling", "iris", "modmenu"]
+    },
+    {
+      "modrinth": "fabulously-optimized",
+      "note": "مودباك أداء مشهور، فيه أكثر من 100 مود"
+    }
+  ],
+  "mods": [
+    { "modrinth": "sodium", "note": "أهم مود للأداء، يضاعف الـFPS" },
+    { "modrinth": "iris", "note": "عشان تشغّل الشيدرز" },
+    { "modrinth": "lithium" },
+    { "modrinth": "jei", "note": "تشوف وصفة أي شي في اللعبة" },
+    { "modrinth": "xaeros-minimap" },
+    { "modrinth": "jade" },
+    { "modrinth": "appleskin" },
+    { "modrinth": "modmenu" }
+  ]
+}
